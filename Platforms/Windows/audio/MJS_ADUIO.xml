@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="10" SoundbankVersion="113">
+	<RootPaths>
+		<ProjectRoot>E:\Users\Documents\WwiseProjects\MJS_ADUIO\</ProjectRoot>
+		<SourceFilesRoot>E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>E:\Users\Documents\WwiseProjects\MJS_ADUIO\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>E:\Users\Documents\WwiseProjects\MJS_ADUIO\GeneratedSoundBanks\Windows\</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<StreamedFiles>
+		<File Id="499259467" Language="SFX">
+			<ShortName>MLG.wav</ShortName>
+			<Path>SFX\MLG_4B8CC0C5.wem</Path>
+		</File>
+		<File Id="576520031" Language="SFX">
+			<ShortName>ZQZY.wav</ShortName>
+			<Path>SFX\ZQZY_4B8CC0C5.wem</Path>
+		</File>
+		<File Id="805523113" Language="SFX">
+			<ShortName>suoxiangpimi.wav</ShortName>
+			<Path>SFX\suoxiangpimi_4B8CC0C5.wem</Path>
+		</File>
+		<File Id="866873438" Language="SFX">
+			<ShortName>YCJF.wav</ShortName>
+			<Path>SFX\YCJF_4B8CC0C5.wem</Path>
+		</File>
+		<File Id="941683207" Language="SFX">
+			<ShortName>QSLS.wav</ShortName>
+			<Path>SFX\QSLS_4B8CC0C5.wem</Path>
+		</File>
+		<File Id="1064186161" Language="SFX">
+			<ShortName>ZJSF.wav</ShortName>
+			<Path>SFX\ZJSF_4B8CC0C5.wem</Path>
+		</File>
+	</StreamedFiles>
+	<MediaFilesNotInAnyBank/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Language="SFX">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+		</SoundBank>
+		<SoundBank Id="2628533142" Language="SFX">
+			<ShortName>MJS_ADUIO</ShortName>
+			<Path>MJS_ADUIO.bnk</Path>
+			<IncludedEvents>
+				<Event Id="1346154384" Name="Pause_Music_MJS"/>
+				<Event Id="3858940540" Name="Play_Leader_Music_MJS"/>
+				<Event Id="2819253218" Name="Play_Music_MJS"/>
+				<Event Id="3538230549" Name="Resume_Music_MJS"/>
+				<Event Id="891849370" Name="Start_Music_MJS"/>
+				<Event Id="1660147614" Name="Stop_Leader_Music_MJS"/>
+				<Event Id="1266384200" Name="Stop_Music_MJS"/>
+			</IncludedEvents>
+			<ReferencedStreamedFiles>
+				<File Id="499259467"/>
+				<File Id="576520031"/>
+				<File Id="805523113"/>
+				<File Id="866873438"/>
+				<File Id="941683207"/>
+				<File Id="1064186161"/>
+			</ReferencedStreamedFiles>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Text -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/17/2024 10:00:26 PM -->
+<GameData>
+	<LocalizedText>
+			<Row Tag="LOC_BUILDING_MJMONUMENT_NAME" Language="zh_Hans_CN">
+				<Text>麻将桌</Text>
+			</Row>
+			<Row Tag="LOC_CIVILIZATION_MJS" Language="zh_Hans_CN">
+				<Text>雀魂文明</Text>
+			</Row>
+			<Row Tag="LOC_CIVILIZATION_MJS_YJ_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>雀魂文明：一姬</Text>
+			</Row>
+			<Row Tag="LOC_CIVILIZATION_MJS_ADJECTIVE" Language="zh_Hans_CN">
+				<Text>雀魂的</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_HONGZHONG" Language="zh_Hans_CN">
+				<Text>红中</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS" Language="zh_Hans_CN">
+				<Text>特色区域：麻将学院</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>麻将学院，雀魂文明特有的科技区域。</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE" Language="zh_Hans_CN">
+				<Text>特色区域：魂天神社</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>魂天神社是雀魂文明的核心区域，所有的雀士都认可的圣地</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER" Language="zh_Hans_CN">
+				<Text>特色区域：立直广场</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>立直广场，雀魂文明别具一格的文化中心，立直的声音在这里经久不衰。</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Language="zh_Hans_CN">
+				<Text>特色区域：麻将区</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>麻将区是雀魂文明的独特娱乐中心，麻将在这里有绝对的统治力。</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT" Language="zh_Hans_CN">
+				<Text>特色建筑：麻将桌</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>麻将桌。</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_FACAI" Language="zh_Hans_CN">
+				<Text>发财</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_BAIBAN" Language="zh_Hans_CN">
+				<Text>白板</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_DONGFENG" Language="zh_Hans_CN">
+				<Text>东风</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_NANFENG" Language="zh_Hans_CN">
+				<Text>南风</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_XIFENG" Language="zh_Hans_CN">
+				<Text>西风</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_BEIFENG" Language="zh_Hans_CN">
+				<Text>北风</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_YIWAN" Language="zh_Hans_CN">
+				<Text>一万</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_JIUWAN" Language="zh_Hans_CN">
+				<Text>九万</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_YISUO" Language="zh_Hans_CN">
+				<Text>一索</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_JIUSUO" Language="zh_Hans_CN">
+				<Text>九索</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_YIBING" Language="zh_Hans_CN">
+				<Text>一饼</Text>
+			</Row>
+			<Row Tag="LOC_CITY_NAME_JIUBING" Language="zh_Hans_CN">
+				<Text>九饼</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_DORA" Language="zh_Hans_CN">
+				<Text>宝牌</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_RIICHI" Language="zh_Hans_CN">
+				<Text>立直</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_IPPATSU" Language="zh_Hans_CN">
+				<Text>一发</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_TSUMO" Language="zh_Hans_CN">
+				<Text>自摸</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_PINFU" Language="zh_Hans_CN">
+				<Text>平和</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_HOUTEI" Language="zh_Hans_CN">
+				<Text>河底</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_TANYAO" Language="zh_Hans_CN">
+				<Text>断幺</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_IIPEEKOO" Language="zh_Hans_CN">
+				<Text>一杯口</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_RINSHAN" Language="zh_Hans_CN">
+				<Text>岭上</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_CHANKAN" Language="zh_Hans_CN">
+				<Text>抢杠</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_HAITEI" Language="zh_Hans_CN">
+				<Text>海底</Text>
+			</Row>
+			<Row Tag="LOC_CITIZEN_NAME_AKADORA" Language="zh_Hans_CN">
+				<Text>红宝牌</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>每个雀魂文明的特色区域（麻将学院，魂天神社，立直广场，麻将区）为所在城市有关的国内贸易路线提供+4[ICON_Food]食物。</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_NAME" Language="zh_Hans_CN">
+				<Text>打麻将到废寝忘食</Text>
+			</Row>
+			<Row Tag="LOC_CIVILIZATION_MJS_NAME" Language="zh_Hans_CN">
+				<Text>雀魂</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_LEADER_YJ_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>一姬在所有人口数量不大于4的城市在建造区域时获得额外13倍[ICON_Production]生产力。</Text>
+			</Row>
+			<Row Tag="LOC_TRAIT_LEADER_YJ_NAME" Language="zh_Hans_CN">
+				<Text>断幺Nomi速攻！</Text>
+			</Row>
+			<Row Tag="LOC_LEADER_YJ_NAME" Language="zh_Hans_CN">
+				<Text>一姬</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJCAMPUS_NAME" Language="zh_Hans_CN">
+				<Text>麻将学院</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJHOLY_SITE_NAME" Language="zh_Hans_CN">
+				<Text>魂天神社</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJTHEATER_NAME" Language="zh_Hans_CN">
+				<Text>立直广场</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_NAME" Language="zh_Hans_CN">
+				<Text>麻将区</Text>
+			</Row>
+			<Row Tag="LOC_BUILDING_MJMONUMENT_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>代替纪念碑，获得额外的+2[ICON_Culture]文化值和+2[ICON_Production]生产力。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJCAMPUS_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>替代学院区域，与雀魂文明特色区域相邻时+2[ICON_Science]科技值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4[ICON_Science]科技值。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>替代圣地区域，与雀魂文明特色区域相邻时+2[ICON_Faith]信仰值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4[ICON_Faith]信仰值。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJTHEATER_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>替代剧院广场，与雀魂文明特色区域相邻时+2[ICON_Culture]文化值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4[ICON_Culture]文化值。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="zh_Hans_CN">
+				<Text>替代娱乐中心，作为国内贸易的起点和终点时提供+8[ICON_Gold]金币。</Text>
+			</Row>
+			<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_YJ_QUOTE" Language="zh_Hans_CN">
+				<Text>防守麻将？那样的打法不是太沉闷了吗，主人，麻将就是要勇往直前哦，来，和我一起勇往直前！</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJCampus_SCIENCE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Science] 科技值来自相邻麻将学院{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJCampus_CULTURE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Culture] 文化值来自相邻麻将学院{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJCampus_FAITH" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Faith] 信仰值来自相邻麻将学院{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJTheater_CULTURE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Culture] 文化值来自相邻立直广场{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJTheater_SCIENCE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Science] 科技值来自相邻立直广场{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJTheater_FAITH" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Faith] 信仰值来自相邻立直广场{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJHoly_Site_FAITH" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Faith] 信仰值来自相邻魂天神社{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJHoly_Site_CULTURE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Culture] 文化值来自相邻魂天神社{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJHoly_Site_SCIENCE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Science] 科技值来自相邻魂天神社{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_FAITH" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Faith] 信仰值来自相邻麻将区{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_CULTURE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Culture] 文化值来自相邻麻将区{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_SCIENCE" Language="zh_Hans_CN">
+				<Text>+{1_num} [ICON_Science] 科技值来自相邻麻将区{1_Num : plural 1?单元格; other?单元格;}。</Text>
+			</Row>
+			<Row Tag="LOC_LOADING_INFO_LEADER_YJ" Language="zh_Hans_CN">
+				<Text>一姬，伟大的断幺女王！雀魂文明的智慧女神与统御者，您对麻将之道的深邃理解与卓越战术闻名于世。当人们第一次走进魂天神社，是你的教导让他们打开了立直麻将的神秘门扉。棒听即立，断幺Nomi，和牌的速度是你制胜的不二法门。在你的领导下，雀魂文明将真正做到先发制人，领导整个世界！</Text>
+			</Row>
+		</LocalizedText>
+</GameData>

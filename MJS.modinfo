@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="837f0481-d9e8-4df3-9877-bae769e465e0" version="1">
+  <Properties>
+    <Name>一姬领导的雀魂文明|Ayaka-led Mahjong Soul Civilization</Name>
+    <Description>文明：魂天神社
+
+文明能力：打麻将到废寝忘食
+效果：每个雀魂文明的特色区域（麻将学院，魂天神社，立直广场，麻将区）为所在城市有关的国内贸易路线提供+4食物。
+
+
+麻将桌
+特色建筑，代替纪念碑，获得额外的+2文化值和+2生产力。
+
+麻将学院
+特色科技区域，替代学院区域，与雀魂文明特色区域相邻时+2科技值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4科技值。
+
+棋牌区
+特色区域，替代娱乐中心，作为国内贸易的起点和终点时提供+6金币
+
+魂天神社
+特色区域，替代圣地区域，与雀魂文明特色区域相邻时+2信仰值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4信仰值。
+
+立直广场
+特色区域，替代剧院广场，与雀魂文明特色区域相邻时+2文化值，与完全相同区域相邻时加成翻倍。作为国内贸易的起点与终点时提供+4文化值。
+
+领袖：一姬
+
+领袖能力：断幺Nomi速攻！
+效果：一姬在所有人口数量不大于4的城市在建造区域时获得10倍生产力。</Description>
+    <Created>1714129207</Created>
+    <Authors>飞哥（QQ2763250973）</Authors>
+    <SpecialThanks>H佬以及群里一众的大佬</SpecialThanks>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <FrontEndActions>
+    <UpdateDatabase id="Config">
+      <File>MJS_Config.xml</File>
+    </UpdateDatabase>
+    <UpdateText id="Text">
+      <File>MJS_Text.xml</File>
+      <File>Expansion1/Expansion1_MJS_Text.xml</File>
+      <File>MJS_Text_en.xml</File>
+      <File>MJS_Text_ja.xml</File>
+      <File>MJS_Text_zh_Hant_HK.xml</File>
+    </UpdateText>
+    <UpdateIcons id="Icon">
+      <File>MJS_Icon.xml</File>
+    </UpdateIcons>
+    <UpdateArt id="Art">
+      <File>TestMode5.dep</File>
+    </UpdateArt>
+    <UpdateColors id="Color">
+      <File>MJS_Color.xml</File>
+    </UpdateColors>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="MJSDatabase">
+      <File>MJS_Civilization.xml</File>
+      <File>MJS_Leaders.xml</File>
+      <File>MJS_Districts.xml</File>
+      <File>MJS_Buildings.xml</File>
+    </UpdateDatabase>
+    <UpdateText id="MJSTexts">
+      <File>MJS_Text.xml</File>
+      <File>Expansion1/Expansion1_MJS_Text.xml</File>
+      <File>MJS_Text_en.xml</File>
+      <File>MJS_Text_ja.xml</File>
+      <File>MJS_Text_zh_Hant_HK.xml</File>
+    </UpdateText>
+    <UpdateIcons id="MJSIcons">
+      <File>MJS_Icon.xml</File>
+    </UpdateIcons>
+    <UpdateArt id="MJSArts">
+      <File>TestMode5.dep</File>
+    </UpdateArt>
+    <UpdateDatabase id="MJSEX1Database">
+      <Properties>
+        <LoadOrder>1000</LoadOrder>
+      </Properties>
+      <File>Expansion1/Expansion1_MJS_Buildings.xml</File>
+      <File>Expansion1/Expansion1_MJS_Moments.xml</File>
+    </UpdateDatabase>
+    <UpdateAudio id="MJSAudio">
+      <File>Platforms/Windows/audio/MJS_ADUIO.ini</File>
+      <File>Platforms/Windows/audio/MJS_ADUIO.bnk</File>
+      <File>Platforms/Windows/audio/MJS_ADUIO.xml</File>
+    </UpdateAudio>
+  </InGameActions>
+  <Files>
+    <File>ArtDefs/Buildings.artdef</File>
+    <File>ArtDefs/Districts.artdef</File>
+    <File>ArtDefs/FallbackLeaders.artdef</File>
+    <File>Expansion1/Expansion1_MJS_Buildings.xml</File>
+    <File>Expansion1/Expansion1_MJS_Moments.xml</File>
+    <File>Expansion1/Expansion1_MJS_Text.xml</File>
+    <File>MJS_Buildings.xml</File>
+    <File>MJS_Civilization.xml</File>
+    <File>MJS_Color.xml</File>
+    <File>MJS_Config.xml</File>
+    <File>MJS_Districts.xml</File>
+    <File>MJS_Icon.xml</File>
+    <File>MJS_Leaders.xml</File>
+    <File>MJS_Text.xml</File>
+    <File>MJS_Text_en.xml</File>
+    <File>MJS_Text_ja.xml</File>
+    <File>MJS_Text_zh_Hant_HK.xml</File>
+    <File>Platforms/MacOS/BLPs/LeaderFallbacks.blp</File>
+    <File>Platforms/MacOS/BLPs/MJSDDS.blp</File>
+    <File>Platforms/MacOS/BLPs/MJS_MOMENTPNG.blp</File>
+    <File>Platforms/Windows/audio/1064186161.wem</File>
+    <File>Platforms/Windows/audio/499259467.wem</File>
+    <File>Platforms/Windows/audio/576520031.wem</File>
+    <File>Platforms/Windows/audio/805523113.wem</File>
+    <File>Platforms/Windows/audio/866873438.wem</File>
+    <File>Platforms/Windows/audio/941683207.wem</File>
+    <File>Platforms/Windows/audio/MJS_ADUIO.bnk</File>
+    <File>Platforms/Windows/audio/MJS_ADUIO.ini</File>
+    <File>Platforms/Windows/audio/MJS_ADUIO.txt</File>
+    <File>Platforms/Windows/audio/MJS_ADUIO.xml</File>
+    <File>Platforms/Windows/audio/PluginInfo.xml</File>
+    <File>Platforms/Windows/BLPs/LeaderFallbacks.blp</File>
+    <File>Platforms/Windows/BLPs/MJSDDS.blp</File>
+    <File>Platforms/Windows/BLPs/MJS_MOMENTPNG.blp</File>
+    <File>TestMode5.dep</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_128.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_128.tex</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_256.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_256.tex</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_32.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_32.tex</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_38.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_38.tex</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_50.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_50.tex</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_80.dds</File>
+    <File>Textures/ICON_BUILDING_MJMONUMENT_80.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_128.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_128.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_200.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_200.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_22.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_22.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_256.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_256.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_30.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_30.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_32.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_32.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_36.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_36.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_44.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_44.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_45.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_45.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_48.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_48.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_50.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_50.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_64.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_64.tex</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_80.dds</File>
+    <File>Textures/ICON_CIVILIZATION_MJS_80.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_128.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_128.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_22.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_22.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_256.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_256.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_32.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_32.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_38.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_38.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_50.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_50.tex</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_80.dds</File>
+    <File>Textures/ICON_DISTRICT_MJCAMPUS_80.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_128.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_128.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_22.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_22.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_256.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_256.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_32.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_32.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_38.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_38.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_50.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_50.tex</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_80.dds</File>
+    <File>Textures/ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_80.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_128.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_128.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_22.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_22.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_256.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_256.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_32.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_32.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_38.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_38.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_50.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_50.tex</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_80.dds</File>
+    <File>Textures/ICON_DISTRICT_MJHOLY_SITE_80.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_128.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_128.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_22.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_22.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_256.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_256.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_32.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_32.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_38.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_38.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_50.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_50.tex</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_80.dds</File>
+    <File>Textures/ICON_DISTRICT_MJTHEATER_80.tex</File>
+    <File>Textures/ICON_LEADER_YJ_256.dds</File>
+    <File>Textures/ICON_LEADER_YJ_256.tex</File>
+    <File>Textures/ICON_LEADER_YJ_32.dds</File>
+    <File>Textures/ICON_LEADER_YJ_32.tex</File>
+    <File>Textures/ICON_LEADER_YJ_45.dds</File>
+    <File>Textures/ICON_LEADER_YJ_45.tex</File>
+    <File>Textures/ICON_LEADER_YJ_48.dds</File>
+    <File>Textures/ICON_LEADER_YJ_48.tex</File>
+    <File>Textures/ICON_LEADER_YJ_50.dds</File>
+    <File>Textures/ICON_LEADER_YJ_50.tex</File>
+    <File>Textures/ICON_LEADER_YJ_55.dds</File>
+    <File>Textures/ICON_LEADER_YJ_55.tex</File>
+    <File>Textures/ICON_LEADER_YJ_64.dds</File>
+    <File>Textures/ICON_LEADER_YJ_64.tex</File>
+    <File>Textures/ICON_LEADER_YJ_80.dds</File>
+    <File>Textures/ICON_LEADER_YJ_80.tex</File>
+    <File>Textures/IMG_DIPLOMACY_BACKGROUND_YJ.dds</File>
+    <File>Textures/IMG_DIPLOMACY_BACKGROUND_YJ.tex</File>
+    <File>Textures/IMG_DIPLOMACY_FOREGROUND.dds</File>
+    <File>Textures/IMG_DIPLOMACY_FOREGROUND.tex</File>
+    <File>Textures/IMG_DIPLOMACY_FOREGROUND_YJ.dds</File>
+    <File>Textures/IMG_DIPLOMACY_FOREGROUND_YJ.tex</File>
+    <File>Textures/IMG_LOADING_BACKGROUND_YJ.dds</File>
+    <File>Textures/IMG_LOADING_BACKGROUND_YJ.tex</File>
+    <File>Textures/IMG_LOADING_FOREGROUND_YJ.dds</File>
+    <File>Textures/IMG_LOADING_FOREGROUND_YJ.tex</File>
+    <File>Textures/IMG_SELECTION_FOREGROUND_YJ.dds</File>
+    <File>Textures/IMG_SELECTION_FOREGROUND_YJ.tex</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJCampus.dds</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJCampus.tex</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJEntertainment_Complex.dds</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJEntertainment_Complex.tex</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJHoly_Site.dds</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJHoly_Site.tex</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJMonument.dds</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJMonument.tex</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJTheater.dds</File>
+    <File>Textures/Moment_Infrastructure_MJS_MJTheater.tex</File>
+    <File>XLPs/LeaderFallbacks.xlp</File>
+    <File>XLPs/MJSDDS.xlp</File>
+    <File>XLPs/MJS_MOMENTPNG.xlp</File>
+  </Files>
+</Mod>

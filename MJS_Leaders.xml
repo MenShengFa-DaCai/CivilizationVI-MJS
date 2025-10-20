@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Leaders -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/17/2024 9:58:34 PM -->
+<GameData>
+	<Types>
+		<Row Type="LEADER_YJ" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_YJ" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_YJ" Name="LOC_LEADER_YJ_NAME" InheritFrom="LEADER_DEFAULT" SceneLayers="4"/>
+	</Leaders>
+	
+	<LoadingInfo>
+		<Row LeaderType="LEADER_YJ" ForegroundImage="IMG_LOADING_FOREGROUND_YJ.dds" BackgroundImage="IMG_LOADING_BACKGROUND_YJ.dds" PlayDawnOfManAudio="1" />
+	</LoadingInfo>
+	<DiplomacyInfo>
+		<Row Type="LEADER_YJ" BackgroundImage="IMG_DIPLOMACY_BACKGROUND_YJ.dds"/>
+	</DiplomacyInfo>
+	
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_YJ" Quote="LOC_PEDIA_LEADERS_PAGE_LEADER_YJ_QUOTE" QuoteAudio="Play_GREE_GO_MISC_PEP_TALK_D_1"/>
+	</LeaderQuotes>
+	
+	<!--修改器部分-->
+
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_YJ" Name="LOC_TRAIT_LEADER_YJ_NAME" Description="LOC_TRAIT_LEADER_YJ_DESCRIPTION"/>
+	</Traits>
+	
+	<LeaderTraits>
+		<Row LeaderType="LEADER_YJ" TraitType="TRAIT_LEADER_YJ"/>
+	</LeaderTraits>
+	<!--谁来改-->
+	<TraitModifiers>
+		<Row>
+			<TraitType>TRAIT_LEADER_YJ</TraitType>
+			<ModifierId>MODIFIER_LEADER_YJ</ModifierId>
+		</Row>
+	</TraitModifiers>
+	
+	<!--改什么-->
+	<Modifiers>
+		<Row>
+			<ModifierId>MODIFIER_LEADER_YJ</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION_MODIFIER</ModifierType>
+			<SubjectRequirementSetId>REQ_CITY_POP</SubjectRequirementSetId>
+		</Row>
+	</Modifiers>
+	
+	<!--改多少-->
+	<ModifierArguments>
+		<Row>	
+			<ModifierId>MODIFIER_LEADER_YJ</ModifierId>
+			<Name>Amount</Name>
+			<Value>1300</Value>
+		</Row>
+	</ModifierArguments>
+
+	<!--条件集-->
+	<RequirementSets>
+		<Row>
+			<RequirementSetId>REQ_CITY_POP</RequirementSetId>
+			<RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType>
+		</Row>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row>
+			<RequirementSetId>REQ_CITY_POP</RequirementSetId>
+			<RequirementId>POP_LESEQL_FOUR</RequirementId>
+		</Row>
+	</RequirementSetRequirements>
+	<!--子条件-->
+	<Requirements>
+		<Row>
+			<RequirementId>POP_LESEQL_FOUR</RequirementId>
+			<RequirementType>REQUIREMENT_CITY_HAS_X_POPULATION</RequirementType>
+			<Inverse>True</Inverse>
+		</Row>
+	</Requirements>
+	<RequirementArguments>
+		<Row>
+			<RequirementId>POP_LESEQL_FOUR</RequirementId>
+			<Name>Amount</Name>
+			<Value>5</Value>
+		</Row>
+	</RequirementArguments>
+</GameData>

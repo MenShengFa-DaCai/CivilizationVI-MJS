@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Color -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/22/2024 9:33:34 AM -->
+<GameData>
+	<Colors>
+		<Row>
+			<Type>COLOR_PLAYER_YJ_PRIMARY</Type>
+			<Color>238,69,69,255</Color>
+		</Row>
+		<Row>
+			<Type>COLOR_PLAYER_YJ_SECONDARY</Type>
+			<Color>255,228,231,255</Color>
+		</Row>
+	</Colors>
+
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_YJ</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_PLAYER_YJ_PRIMARY</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_YJ_SECONDARY</SecondaryColor>
+		</Row>
+	</PlayerColors>
+</GameData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Building -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/17/2024 9:56:10 PM -->
+<GameData>
+	<Types>
+		<Row Type="BUILDING_MJMONUMENT" Kind="KIND_BUILDING"/>
+	</Types>
+	<BuildingReplaces>
+		<Row CivUniqueBuildingType="BUILDING_MJMONUMENT" ReplacesBuildingType="BUILDING_MONUMENT"/>
+	</BuildingReplaces>
+	<Buildings>
+		<Row BuildingType="BUILDING_MJMONUMENT" Name="LOC_BUILDING_MJMONUMENT_NAME" PrereqDistrict="DISTRICT_CITY_CENTER" PurchaseYield="YIELD_GOLD" Cost="30" AdvisorType="ADVISOR_CULTURE" TraitType="TRAIT_BUILDING_MJMONUMENT"/>
+	</Buildings>
+	<Building_YieldChanges>
+		<Row BuildingType="BUILDING_MJMONUMENT" YieldType="YIELD_CULTURE" YieldChange="4"/>
+		<Row BuildingType="BUILDING_MJMONUMENT" YieldType="YIELD_PRODUCTION" YieldChange="2"/>
+	</Building_YieldChanges>
+</GameData>

@@ -1,0 +1,20 @@
+Event	ID	Name			Wwise Object Path	Notes
+	891849370	Start_Music_MJS			\Music\Start_Music_MJS	
+	1266384200	Stop_Music_MJS			\Music\Stop_Music_MJS	
+	1346154384	Pause_Music_MJS			\Music\Pause_Music_MJS	
+	1660147614	Stop_Leader_Music_MJS			\Music\Stop_Leader_Music_MJS	
+	2819253218	Play_Music_MJS			\Music\Play_Music_MJS	
+	3538230549	Resume_Music_MJS			\Music\Resume_Music_MJS	
+	3858940540	Play_Leader_Music_MJS			\Music\Play_Leader_Music_MJS	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	373350295	Game_Location			\Default Work Unit\Game_Location	
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	499259467	MLG	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\MLG_4B8CC0C5.wem	499259467.wem	\Interactive Music Hierarchy\Default Work Unit\TestMusic\Playlist02\Seg0201\MLG	
+	576520031	ZQZY	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\ZQZY_4B8CC0C5.wem	576520031.wem	\Interactive Music Hierarchy\Default Work Unit\TestMusic\Playlist01\Seg0101\ZQZY	
+	805523113	suoxiangpimi	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\suoxiangpimi_4B8CC0C5.wem	805523113.wem	\Interactive Music Hierarchy\Default Work Unit\LeaderMusic\LeaderPlaylist\SegLeader\suoxiangpimi	
+	866873438	YCJF	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\YCJF_4B8CC0C5.wem	866873438.wem	\Interactive Music Hierarchy\Default Work Unit\TestMusic\Playlist04\Seg0402\YCJF	
+	941683207	QSLS	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\QSLS_4B8CC0C5.wem	941683207.wem	\Interactive Music Hierarchy\Default Work Unit\TestMusic\Playlist03\Seg0301\QSLS	
+	1064186161	ZJSF	E:\Users\Documents\WwiseProjects\MJS_ADUIO\.cache\Windows\SFX\ZJSF_4B8CC0C5.wem	1064186161.wem	\Interactive Music Hierarchy\Default Work Unit\TestMusic\Playlist04\Seg0401\ZJSF	
+

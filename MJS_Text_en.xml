@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Text_en -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/23/2024 6:40:39 PM -->
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_BUILDING_MJMONUMENT_NAME" Language="en_US">
+			<Text>Mahjong Table</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS" Language="en_US">
+			<Text>MahJong Soul Civilization</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_DESCRIPTION" Language="en_US">
+			<Text>MahJong Soul Civilization:Ichihime</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_ADJECTIVE" Language="en_US">
+			<Text>MahJong Soul's</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_HONGZHONG" Language="en_US">
+			<Text>Chyuu</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS" Language="en_US">
+			<Text>Trait District: Mahjong Campus</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS_DESCRIPTION" Language="en_US">
+			<Text>The Mahjong Campus, a distinctive technological district unique to the MahJong Soul Civilization.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE" Language="en_US">
+			<Text>Trait District:Mahjong Soul Temple</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="en_US">
+			<Text>Mahjong Soul Temple.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER" Language="en_US">
+			<Text>Trait District:Richi Theater</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER_DESCRIPTION" Language="en_US">
+			<Text>Richi Theater, a distinctive center for art and entertainment in the Soul of Mahjong Civilization.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Language="en_US">
+			<Text>Trait District: Mahjong Quarter</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="en_US">
+			<Text>The Mahjong Quarter is the core functional area of the Entertainment Center.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT" Language="en_US">
+			<Text>Trait Building: Mahjong Table</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT_DESCRIPTION" Language="en_US">
+			<Text>Mahjong Table.</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_FACAI" Language="en_US">
+			<Text>Hatsu</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_BAIBAN" Language="en_US">
+			<Text>Haku</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_DONGFENG" Language="en_US">
+			<Text>Ton</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NANFENG" Language="en_US">
+			<Text>Nan</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_XIFENG" Language="en_US">
+			<Text>Chya</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_BEIFENG" Language="en_US">
+			<Text>Pee</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YIWAN" Language="en_US">
+			<Text>Iiman</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_JIUWAN" Language="en_US">
+			<Text>Kyuman</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YISUO" Language="en_US">
+			<Text>Iisoo</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_JIUSUO" Language="en_US">
+			<Text>Kyusoo</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YIBING" Language="en_US">
+			<Text>Iipin</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_XIFENG" Language="en_US">
+			<Text>Kyupin</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_DORA" Language="en_US">
+			<Text>Dora</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_RIICHI" Language="en_US">
+			<Text>Richi</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_IPPATSU" Language="en_US">
+			<Text>Ippatsu</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_TSUMO" Language="en_US">
+			<Text>Tusmo</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_PINFU" Language="en_US">
+			<Text>Pinfu</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_HOUTEI" Language="en_US">
+			<Text>Houtei</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_TANYAO" Language="en_US">
+			<Text>Tanyao</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_IIPEEKOO" Language="en_US">
+			<Text>Iipeekoo</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_RINSHAN" Language="en_US">
+			<Text>Rinshan</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_CHANKAN" Language="en_US">
+			<Text>Chankan</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_HAITEI" Language="en_US">
+			<Text>Haitei</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_AKADORA" Language="en_US">
+			<Text>Akadora</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_DESCRIPTION" Language="en_US">
+			<Text>Each unique district (Mahjong Campus, Mahjong Soul Temple,Richi Theater, Mahjong Quarter) in a Mahjong Soul civilization provides +4 [ICON_Food] Food to domestic trade routes originating from its city.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_NAME" Language="en_US">
+			<Text>Obsessive Mahjong Playing</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_NAME" Language="en_US">
+			<Text>Mahjong Soul</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_YJ_DESCRIPTION" Language="en_US">
+			<Text>Yihime gains an additional 13 times [ICON_Production] Production when building districts in cities with populations not exceeding 4.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_YJ_NAME" Language="en_US">
+			<Text>Tanyao Nomi Blitz!</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_YJ_NAME" Language="en_US">
+			<Text>Ichihime</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCAMPUS_NAME" Language="en_US">
+			<Text>Mahjong Campus</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHOLY_SITE_NAME" Language="en_US">
+			<Text>Mahjong Soul Temple</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTHEATER_NAME" Language="en_US">
+			<Text>Richi Theater</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_NAME" Language="en_US">
+			<Text>Mahjong Quarter</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MJMONUMENT_DESCRIPTION" Language="en_US">
+			<Text>Replaces Monuments, granting an additional +2 [ICON_Culture] Culture and +2 [ICON_Production] Production.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCAMPUS_DESCRIPTION" Language="en_US">
+			<Text>Replaces the Campus District. Provides +2 [ICON_Science] Science when adjacent to Mahjong Soul unique districts, doubling the bonus if adjacent to identical districts. Also grants +4 [ICON_Science] Science when serving as the origin and destination of domestic trade routes.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="en_US">
+			<Text>Replaces the Holy Site District. Provides +2 [ICON_Faith] Faith when adjacent to Mahjong Soul unique districts, doubling the bonus if adjacent to identical districts. Also grants +4 [ICON_Faith] Faith when serving as the origin and destination of domestic trade routes.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTHEATER_DESCRIPTION" Language="en_US">
+			<Text>Replaces the Theater Square District. Provides +2 [ICON_Culture] Culture when adjacent to Mahjong Soul unique districts, doubling the bonus if adjacent to identical districts. Also grants +4 [ICON_Culture] Culture when serving as the origin and destination of domestic trade routes.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="en_US">
+			<Text>Replaces the Entertainment Complex, providing +8 [ICON_Gold] Gold when serving as the origin and destination of domestic trade routes.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_YJ_QUOTE" Language="en_US">
+			<Text>"Defensive mahjong? How dull, Master! Mahjong is about charging forward! Come, let's charge together!"</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_SCIENCE" Language="en_US">
+			<Text>+{1_num} [ICON_Science] Science from adjacent {1_Num : plural 1?Mahjong Campus tile; other?Mahjong Campus tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_CULTURE" Language="en_US">
+			<Text>+{1_num} [ICON_Culture] Culture from adjacent {1_Num : plural 1?Mahjong Campus tile; other?Mahjong Campus tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_FAITH" Language="en_US">
+			<Text>+{1_num} [ICON_Faith] Faith from adjacent {1_Num : plural 1?Mahjong Campus tile; other?Mahjong Campus tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_CULTURE" Language="en_US">
+			<Text>+{1_num} [ICON_Culture] Culture from adjacent Richi Theater {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_SCIENCE" Language="en_US">
+			<Text>+{1_num} [ICON_Science] Science from adjacent Richi Theater {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_FAITH" Language="en_US">
+			<Text>+{1_num} [ICON_Faith] Faith from adjacent Richi Theater {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_FAITH" Language="en_US">
+			<Text>+{1_num} [ICON_Faith] Faith from adjacent Mahjong Soul Temple {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_CULTURE" Language="en_US">
+			<Text>+{1_num} [ICON_Culture] Culture from adjacent Mahjong Soul Temple {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_SCIENCE" Language="en_US">
+			<Text>+{1_num} [ICON_Science] Science from adjacent Mahjong Soul Temple {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_FAITH" Language="en_US">
+			<Text>+{1_num} [ICON_Faith] Faith from adjacent Mahjong Quarter {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_CULTURE" Language="en_US">
+			<Text>+{1_num} [ICON_Culture] Culture from adjacent Mahjong Quarter {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_SCIENCE" Language="en_US">
+			<Text>+{1_num} [ICON_Science] Science from adjacent Mahjong Quarter {1_Num : plural 1?tile; other?tiles}.</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_INFO_LEADER_YJ" Language="en_US">
+			<Text>Ichihime, the Great Tanyao Queen! Wisdom goddess and ruler of the Mahjong Soul civilization, your profound understanding of mahjong and brilliant tactics are renowned worldwide. When people first enter the Mahjong Soul Temple, it is your teachings that open the mysterious doors to Richi Mahjong. Ready to declare Richi at the slightest opportunity, executing Tanyao Nomi with lightning speed, your ability to quickly complete hands is your ultimate path to victory. Under your leadership, the Mahjong Soul civilization will truly seize the initiative, leading the world!</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

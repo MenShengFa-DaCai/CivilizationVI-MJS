@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Civilization -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/17/2024 9:59:09 PM -->
+<GameData>
+	<Types>
+		<Row Type="CIVILIZATION_MJS" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_DISTRICT_MJCAMPUS" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_DISTRICT_MJHOLY_SITE" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_DISTRICT_MJTHEATER" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_BUILDING_MJMONUMENT" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_MJS" Name="LOC_CIVILIZATION_MJS" Description="LOC_CIVILIZATION_MJS_YJ_DESCRIPTION" Adjective="LOC_CIVILIZATION_MJS_ADJECTIVE" RandomCityNameDepth="14" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" Ethnicity="ETHNICITY_ASIAN"/>
+	</Civilizations>
+	<CivilizationLeaders>
+		<Row CivilizationType="CIVILIZATION_MJS" LeaderType="LEADER_YJ" CapitalName="LOC_CITY_NAME_HONGZHONG"/>
+	</CivilizationLeaders>
+	<Traits>
+		<Row TraitType="TRAIT_DISTRICT_MJCAMPUS" Name="LOC_TRAIT_DISTRICT_MJCAMPUS" Description="LOC_TRAIT_DISTRICT_MJCAMPUS_DESCRIPTION"/>
+		<Row TraitType="TRAIT_DISTRICT_MJHOLY_SITE" Name="LOC_TRAIT_DISTRICT_MJHOLY_SITE" Description="LOC_TRAIT_DISTRICT_MJHOLY_SITE_DESCRIPTION"/>
+		<Row TraitType="TRAIT_DISTRICT_MJTHEATER" Name="LOC_TRAIT_DISTRICT_MJTHEATER" Description="LOC_TRAIT_DISTRICT_MJTHEATER_DESCRIPTION"/>
+		<Row TraitType="TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Name="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Description="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION"/>
+		<Row TraitType="TRAIT_BUILDING_MJMONUMENT" Name="LOC_TRAIT_BUILDING_MJMONUMENT" Description="LOC_TRAIT_BUILDING_MJMONUMENT_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_MJS" TraitType="TRAIT_DISTRICT_MJCAMPUS"/>
+		<Row CivilizationType="CIVILIZATION_MJS" TraitType="TRAIT_DISTRICT_MJHOLY_SITE"/>
+		<Row CivilizationType="CIVILIZATION_MJS" TraitType="TRAIT_DISTRICT_MJTHEATER"/>
+		<Row CivilizationType="CIVILIZATION_MJS" TraitType="TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX"/>
+		<Row CivilizationType="CIVILIZATION_MJS" TraitType="TRAIT_BUILDING_MJMONUMENT"/>
+	</CivilizationTraits>
+
+	<CityNames>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_HONGZHONG"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_FACAI"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_BAIBAN"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_DONGFENG"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_NANFENG"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_XIFENG"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_BEIFENG"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_YIWAN"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_JIUWAN"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_YISUO"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_JIUSUO"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_YIBING"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CityName="LOC_CITY_NAME_JIUBING"/>
+	</CityNames>
+
+	<CivilizationCitizenNames>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_DORA"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_RIICHI"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_IPPATSU"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_TSUMO"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_PINFU"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_HOUTEI"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_AKADORA" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_TANYAO" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_IIPEEKOO" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_RINSHAN" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_CHANKAN" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_MJS" CitizenName="LOC_CITIZEN_NAME_HAITEI" Female="1"/>
+	</CivilizationCitizenNames>
+
+	<StartBiasRivers>
+		<Row CivilizationType="CIVILIZATION_MJS" Tier="4"/>
+	</StartBiasRivers>
+	<StartBiasFeatures>
+		<Row CivilizationType="CIVILIZATION_MJS" FeatureType="FEATURE_DEAD_SEA" Tier="2"/>
+	</StartBiasFeatures>
+
+	<Colors>
+		<Row>
+			<Type>COLOR_PLAYER_YJ_PRIMARY</Type>
+			<Color>238,69,69,255</Color>
+		</Row>
+		<Row>
+			<Type>COLOR_PLAYER_YJ_SECONDARY</Type>
+			<Color>255,228,231,255</Color>
+		</Row>
+	</Colors>
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_YJ</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_PLAYER_YJ_PRIMARY</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_YJ_SECONDARY</SecondaryColor>
+			<TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+		</Row>
+	</PlayerColors>
+
+</GameData>

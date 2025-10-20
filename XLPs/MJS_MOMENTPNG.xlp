@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>1</major>
+		<minor>0</minor>
+		<build>0</build>
+		<revision>0</revision>
+	</m_Version>
+	<m_ClassName text="UITexture"/>
+	<m_PackageName text="MJS_MOMENTPNG"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="Moment_Infrastructure_MJS_MJCampus"/>
+			<m_ObjectName text="Moment_Infrastructure_MJS_MJCampus"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Moment_Infrastructure_MJS_MJEntertainment_Complex"/>
+			<m_ObjectName text="Moment_Infrastructure_MJS_MJEntertainment_Complex"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Moment_Infrastructure_MJS_MJHoly_Site"/>
+			<m_ObjectName text="Moment_Infrastructure_MJS_MJHoly_Site"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Moment_Infrastructure_MJS_MJMonument"/>
+			<m_ObjectName text="Moment_Infrastructure_MJS_MJMonument"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Moment_Infrastructure_MJS_MJTheater"/>
+			<m_ObjectName text="Moment_Infrastructure_MJS_MJTheater"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>MACOS</Element>
+		<Element>IOS</Element>
+		<Element>LINUX</Element>
+		<Element>XBONE</Element>
+		<Element>PS4</Element>
+		<Element>SWITCH</Element>
+		<Element>STADIA</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>
+

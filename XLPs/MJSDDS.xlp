@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>1</major>
+		<minor>0</minor>
+		<build>0</build>
+		<revision>0</revision>
+	</m_Version>
+	<m_ClassName text="UITexture"/>
+	<m_PackageName text="MJSDDS"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_128"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_256"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_32"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_38"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_50"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_MJMONUMENT_80"/>
+			<m_ObjectName text="ICON_BUILDING_MJMONUMENT_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_128"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_200"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_200"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_22"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_256"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_30"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_30"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_32"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_36"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_36"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_44"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_44"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_45"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_48"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_50"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_64"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_MJS_80"/>
+			<m_ObjectName text="ICON_CIVILIZATION_MJS_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_128"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_22"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_256"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_32"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_38"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_50"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJCAMPUS_80"/>
+			<m_ObjectName text="ICON_DISTRICT_MJCAMPUS_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_128"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_22"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_256"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_32"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_38"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_50"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_80"/>
+			<m_ObjectName text="ICON_DISTRICT_MJENTERTAINMENT_COMPLEX_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_128"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_22"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_256"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_32"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_38"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_50"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJHOLY_SITE_80"/>
+			<m_ObjectName text="ICON_DISTRICT_MJHOLY_SITE_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_128"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_22"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_256"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_32"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_38"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_50"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_DISTRICT_MJTHEATER_80"/>
+			<m_ObjectName text="ICON_DISTRICT_MJTHEATER_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_256"/>
+			<m_ObjectName text="ICON_LEADER_YJ_256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_32"/>
+			<m_ObjectName text="ICON_LEADER_YJ_32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_45"/>
+			<m_ObjectName text="ICON_LEADER_YJ_45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_48"/>
+			<m_ObjectName text="ICON_LEADER_YJ_48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_50"/>
+			<m_ObjectName text="ICON_LEADER_YJ_50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_55"/>
+			<m_ObjectName text="ICON_LEADER_YJ_55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_64"/>
+			<m_ObjectName text="ICON_LEADER_YJ_64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_YJ_80"/>
+			<m_ObjectName text="ICON_LEADER_YJ_80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_DIPLOMACY_BACKGROUND_YJ"/>
+			<m_ObjectName text="IMG_DIPLOMACY_BACKGROUND_YJ"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_LOADING_BACKGROUND_YJ"/>
+			<m_ObjectName text="IMG_LOADING_BACKGROUND_YJ"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_LOADING_FOREGROUND_YJ"/>
+			<m_ObjectName text="IMG_LOADING_FOREGROUND_YJ"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_SELECTION_FOREGROUND_YJ"/>
+			<m_ObjectName text="IMG_SELECTION_FOREGROUND_YJ"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_LOADING_FOREGROUND_YJ1"/>
+			<m_ObjectName text="IMG_LOADING_FOREGROUND_YJ"/>
+		</Element>
+		<Element>
+			<m_EntryID text="IMG_LOADING_FOREGROUND_YJ2"/>
+			<m_ObjectName text="IMG_LOADING_FOREGROUND_YJ"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>MACOS</Element>
+		<Element>IOS</Element>
+		<Element>LINUX</Element>
+		<Element>XBONE</Element>
+		<Element>PS4</Element>
+		<Element>SWITCH</Element>
+		<Element>STADIA</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>
+

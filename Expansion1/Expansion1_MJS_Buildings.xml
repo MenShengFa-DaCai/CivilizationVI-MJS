@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Expansion1_MJS_Buildings -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/20/2024 9:35:48 AM -->
+<GameData>
+	<Types></Types>
+	<Buildings>
+		<Update>
+			<Where BuildingType="BUILDING_MJMONUMENT"/>
+			<Set>
+				<Description>LOC_BUILDING_MJMONUMENT_EXPANSION1_DESCRIPTION</Description>
+			</Set>
+		</Update>
+	</Buildings>
+	<Building_YieldChanges>
+	</Building_YieldChanges>
+	<BuildingModifiers>
+		<Row BuildingType="BUILDING_MJMONUMENT" ModifierId="MONUMENT_LOYALTY"/>
+		<Row BuildingType="BUILDING_MJMONUMENT" ModifierId="MONUMENT_CULTURE_AT_FULL_LOYALTY"/>
+	</BuildingModifiers>
+</GameData>

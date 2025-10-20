@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Expansion1_MJS_Moments -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/21/2024 12:45:28 PM -->
+<GameData>
+	<MomentIllustrations>
+		<Row MomentIllustrationType="MOMENT_ILLUSTRATION_UNIQUE_BUILDING" MomentDataType="MOMENT_DATA_BUILDING" GameDataType="BUILDING_MJMONUMENT" Texture="Moment_Infrastructure_MJS_MJMonument"/>
+		<Row MomentIllustrationType="MOMENT_ILLUSTRATION_UNIQUE_DISTRICT" MomentDataType="MOMENT_DATA_DISTRICT" GameDataType="DISTRICT_MJHOLY_SITE" Texture="Moment_Infrastructure_MJS_MJHoly_Site"/>
+		<Row MomentIllustrationType="MOMENT_ILLUSTRATION_UNIQUE_DISTRICT" MomentDataType="MOMENT_DATA_DISTRICT" GameDataType="DISTRICT_MJCAMPUS" Texture="Moment_Infrastructure_MJS_MJCampus"/>
+		<Row MomentIllustrationType="MOMENT_ILLUSTRATION_UNIQUE_DISTRICT" MomentDataType="MOMENT_DATA_DISTRICT" GameDataType="DISTRICT_MJTHEATER" Texture="Moment_Infrastructure_MJS_MJTheater"/>
+		<Row MomentIllustrationType="MOMENT_ILLUSTRATION_UNIQUE_DISTRICT" MomentDataType="MOMENT_DATA_DISTRICT" GameDataType="DISTRICT_MJENTERTAINMENT_COMPLEX" Texture="Moment_Infrastructure_MJS_MJEntertainment_Complex"/>
+	</MomentIllustrations>
+</GameData>

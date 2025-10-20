@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Text_jp -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/23/2024 7:02:14 PM -->
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_BUILDING_MJMONUMENT_NAME" Language="ja_JP">
+			<Text>麻雀テーブル</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS" Language="ja_JP">
+			<Text>雀魂文明</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_DESCRIPTION" Language="ja_JP">
+			<Text>雀魂文明：一姫</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_ADJECTIVE" Language="ja_JP">
+			<Text>雀魂の</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_HONGZHONG" Language="ja_JP">
+			<Text>中</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS" Language="ja_JP">
+			<Text>特色地区：麻雀学院</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJCAMPUS_DESCRIPTION" Language="ja_JP">
+			<Text>麻雀学院は雀魂文明特有の科学地区です。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE" Language="ja_JP">
+			<Text>特色地区：魂天神社</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="ja_JP">
+			<Text>魂天神社。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER" Language="ja_JP">
+			<Text>特色地区：立直広場</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJTHEATER_DESCRIPTION" Language="ja_JP">
+			<Text>立直広場は雀魂文明のユニークな芸術とエンターテイメントの中心です。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX" Language="ja_JP">
+			<Text>特色地区：麻雀区</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="ja_JP">
+			<Text>麻雀区はエンターテイメントセンターの核となる機能地区です。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT" Language="ja_JP">
+			<Text>特色建築：麻雀テーブル</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUILDING_MJMONUMENT_DESCRIPTION" Language="ja_JP">
+			<Text>麻雀テーブル。</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_FACAI" Language="ja_JP">
+			<Text>発</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_BAIBAN" Language="ja_JP">
+			<Text>白</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_DONGFENG" Language="ja_JP">
+			<Text>東風</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NANFENG" Language="ja_JP">
+			<Text>南風</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_XIFENG" Language="ja_JP">
+			<Text>西風</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_BEIFENG" Language="ja_JP">
+			<Text>北風</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YIWAN" Language="ja_JP">
+			<Text>一萬</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_JIUWAN" Language="ja_JP">
+			<Text>九萬</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YISUO" Language="ja_JP">
+			<Text>一索</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_JIUSUO" Language="ja_JP">
+			<Text>九索</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_YIBING" Language="ja_JP">
+			<Text>一筒</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_JIUBING" Language="ja_JP">
+			<Text>九筒</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_DORA" Language="ja_JP">
+			<Text>ドラ</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_RIICHI" Language="ja_JP">
+			<Text>リーチ</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_IPPATSU" Language="ja_JP">
+			<Text>一発</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_TSUMO" Language="ja_JP">
+			<Text>ツモ</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_PINFU" Language="ja_JP">
+			<Text>平和</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_HOUTEI" Language="ja_JP">
+			<Text>河底</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_TANYAO" Language="ja_JP">
+			<Text>断么九</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_IIPEEKOO" Language="ja_JP">
+			<Text>一盃口</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_RINSHAN" Language="ja_JP">
+			<Text>嶺上</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_CHANKAN" Language="ja_JP">
+			<Text>槍槓</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_HAITEI" Language="ja_JP">
+			<Text>海底</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_NAME_AKADORA" Language="ja_JP">
+			<Text>赤ドラ</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_DESCRIPTION" Language="ja_JP">
+			<Text>各雀魂文明の特徴エリア（麻雀学院、魂天神社、立直広場、麻雀区）は、それぞれの都市における国内貿易ルートに+4[ICON_Food]食料を提供します。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_MJS_NAME" Language="ja_JP">
+			<Text>麻雀に没頭</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MJS_NAME" Language="ja_JP">
+			<Text>雀魂</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_YJ_DESCRIPTION" Language="ja_JP">
+			<Text>一姫は、人口が4以下の都市で区域を建設する際に、追加で13倍[ICON_Production]生産力を得ます。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_YJ_NAME" Language="ja_JP">
+			<Text>断幺九ノミ速攻！</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_YJ_NAME" Language="ja_JP">
+			<Text>一姫</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCAMPUS_NAME" Language="ja_JP">
+			<Text>麻雀学院</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHOLY_SITE_NAME" Language="ja_JP">
+			<Text>魂天神社</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTHEATER_NAME" Language="ja_JP">
+			<Text>リーチ広場</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_NAME" Language="ja_JP">
+			<Text>麻雀区</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MJMONUMENT_DESCRIPTION" Language="ja_JP">
+			<Text>記念碑に代わり、追加の+2[ICON_Culture]文化値と+2[ICON_Production]生産力を獲得します。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCAMPUS_DESCRIPTION" Language="ja_JP">
+			<Text>学院区域に代わり、雀魂文明の特徴エリアと隣接すると+2[ICON_Science]科学値が得られ、完全に同じエリアと隣接するとボーナスが倍増します。国内貿易の起点および終点として+4[ICON_Science]科学値を提供します。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHOLY_SITE_DESCRIPTION" Language="ja_JP">
+			<Text>聖地区域に代わり、雀魂文明の特徴エリアと隣接すると+2[ICON_Faith]信仰値が得られ、完全に同じエリアと隣接するとボーナスが倍増します。国内貿易の起点および終点として+4[ICON_Faith]信仰値を提供します。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTHEATER_DESCRIPTION" Language="ja_JP">
+			<Text>劇場広場に代わり、雀魂文明の特徴エリアと隣接すると+2[ICON_Culture]文化値が得られ、完全に同じエリアと隣接するとボーナスが倍増します。国内貿易の起点および終点として+4[ICON_Culture]文化値を提供します。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" Language="ja_JP">
+			<Text>娯楽センターに代わり、国内貿易の起点および終点として+8[ICON_Gold]金貨を提供します。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_YJ_QUOTE" Language="ja_JP">
+			<Text>守備的な麻雀？そんな退屈な戦い方はいかがなものか、主よ。麻雀は前進あるのみだ。さあ、共に前進しよう！</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_SCIENCE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Science] 科学値は隣接する麻雀学院から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_CULTURE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Culture] 文化値は隣接する麻雀学院から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJCampus_FAITH" Language="ja_JP">
+			<Text>+{1_num} [ICON_Faith] 信仰値は隣接する麻雀学院から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_CULTURE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Culture] 文化値は隣接するリーチ広場から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_SCIENCE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Science] 科学値は隣接するリーチ広場から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJTheater_FAITH" Language="ja_JP">
+			<Text>+{1_num} [ICON_Faith] 信仰値は隣接するリーチ広場から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_FAITH" Language="ja_JP">
+			<Text>+{1_num} [ICON_Faith] 信仰値は隣接する魂天神社から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_CULTURE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Culture] 文化値は隣接する魂天神社から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJHoly_Site_SCIENCE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Science] 科学値は隣接する魂天神社から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_FAITH" Language="ja_JP">
+			<Text>+{1_num} [ICON_Faith] 信仰値は隣接する麻雀区から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_CULTURE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Culture] 文化値は隣接する麻雀区から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_DISTRICT_MJEntertainment_Complex_SCIENCE" Language="ja_JP">
+			<Text>+{1_num} [ICON_Science] 科学値は隣接する麻雀区から{1_Num : plural 1?セル; other?セル;}。</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_INFO_LEADER_YJ" Language="ja_JP">
+			<Text>一姫、偉大な断幺の女王よ！雀魂文明の知恵の女神であり統治者、あなたの麻雀への深い理解と卓越した戦術は世界に名を馳せています。人々が初めて魂天神社に足を踏み入れた時、あなたの導きでリーチ麻雀の神秘の扉が開かれました。即リーチ、断幺Nomi、和了への速さこそがあなたの勝利の鍵です。あなたの指導のもと、雀魂文明は真に先手を制し、世界をリードするでしょう！</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

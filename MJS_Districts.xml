@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MJS_Districts -->
+<!-- Author: admin -->
+<!-- DateCreated: 4/17/2024 10:00:56 PM -->
+<GameData>
+	<Types>
+		<Row Type="DISTRICT_MJHOLY_SITE" Kind="KIND_DISTRICT"/>
+		<Row Type="DISTRICT_MJCAMPUS" Kind="KIND_DISTRICT"/>
+		<Row Type="DISTRICT_MJTHEATER" Kind="KIND_DISTRICT"/>
+		<Row Type="DISTRICT_MJENTERTAINMENT_COMPLEX" Kind="KIND_DISTRICT"/>
+	</Types>
+
+	<DistrictReplaces>
+		<Row CivUniqueDistrictType="DISTRICT_MJHOLY_SITE" ReplacesDistrictType="DISTRICT_HOLY_SITE"/>
+		<Row CivUniqueDistrictType="DISTRICT_MJCAMPUS" ReplacesDistrictType="DISTRICT_CAMPUS"/>
+		<Row CivUniqueDistrictType="DISTRICT_MJTHEATER" ReplacesDistrictType="DISTRICT_THEATER"/>
+		<Row CivUniqueDistrictType="DISTRICT_MJENTERTAINMENT_COMPLEX" ReplacesDistrictType="DISTRICT_ENTERTAINMENT_COMPLEX"/>
+	</DistrictReplaces>
+
+	<Districts>
+		<Row DistrictType="DISTRICT_MJCAMPUS" Name="LOC_DISTRICT_MJCAMPUS_NAME" Description="LOC_DISTRICT_MJCAMPUS_DESCRIPTION" PrereqTech="TECH_WRITING" PlunderType="PLUNDER_SCIENCE" PlunderAmount="15" AdvisorType="ADVISOR_TECHNOLOGY" Cost="30" CostProgressionModel="COST_PROGRESSION_NUM_UNDER_AVG_PLUS_TECH" CostProgressionParam1="40" Maintenance="1" RequiresPlacement="true" RequiresPopulation="true" Aqueduct="false" NoAdjacentCity="false" InternalOnly="false" ZOC="false" CaptureRemovesBuildings="false" CaptureRemovesCityDefenses="false" MilitaryDomain="NO_DOMAIN" CityStrengthModifier="2" TraitType="TRAIT_DISTRICT_MJCAMPUS"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" Name="LOC_DISTRICT_MJHOLY_SITE_NAME" Description="LOC_DISTRICT_MJHOLY_SITE_DESCRIPTION" PrereqTech="TECH_ASTROLOGY" PlunderType="PLUNDER_FAITH" PlunderAmount="15" AdvisorType="ADVISOR_RELIGIOUS" Cost="30" CostProgressionModel="COST_PROGRESSION_NUM_UNDER_AVG_PLUS_TECH" CostProgressionParam1="40" Maintenance="1" RequiresPlacement="true" RequiresPopulation="true" AllowsHolyCity="true" Aqueduct="false" NoAdjacentCity="false" InternalOnly="false" ZOC="false" CaptureRemovesBuildings="false" CaptureRemovesCityDefenses="false" MilitaryDomain="NO_DOMAIN" Appeal="1" CityStrengthModifier="2" TraitType="TRAIT_DISTRICT_MJHOLY_SITE"/>
+		<Row DistrictType="DISTRICT_MJENTERTAINMENT_COMPLEX" Name="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_NAME" Description="LOC_DISTRICT_MJENTERTAINMENT_COMPLEX_DESCRIPTION" PrereqCivic="CIVIC_GAMES_RECREATION" PlunderType="PLUNDER_HEAL" PlunderAmount="50" AdvisorType="ADVISOR_GENERIC" Cost="30" Entertainment="1" CostProgressionModel="COST_PROGRESSION_NUM_UNDER_AVG_PLUS_TECH" CostProgressionParam1="40" Maintenance="1" RequiresPlacement="true" RequiresPopulation="true" Aqueduct="false" NoAdjacentCity="false" InternalOnly="false" ZOC="false" CaptureRemovesBuildings="false" CaptureRemovesCityDefenses="false" MilitaryDomain="NO_DOMAIN" Appeal="1" CityStrengthModifier="2" TraitType="TRAIT_DISTRICT_MJENTERTAINMENT_COMPLEX"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" Name="LOC_DISTRICT_MJTHEATER_NAME" Description="LOC_DISTRICT_MJTHEATER_DESCRIPTION" PrereqCivic="CIVIC_DRAMA_POETRY" PlunderType="PLUNDER_CULTURE" PlunderAmount="15" AdvisorType="ADVISOR_CULTURE" Cost="30" CostProgressionModel="COST_PROGRESSION_NUM_UNDER_AVG_PLUS_TECH" CostProgressionParam1="40" Maintenance="1" RequiresPlacement="true" RequiresPopulation="true" Aqueduct="false" NoAdjacentCity="false" InternalOnly="false" ZOC="false" CaptureRemovesBuildings="false" CaptureRemovesCityDefenses="false" MilitaryDomain="NO_DOMAIN" Appeal="1" CityStrengthModifier="2" TraitType="TRAIT_DISTRICT_MJTHEATER"/>
+	</Districts>
+
+	<!--商路加成-->
+	<District_TradeRouteYields>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldType="YIELD_FOOD" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="0"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldType="YIELD_CULTURE" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="0"/>
+		<Row DistrictType="DISTRICT_MJENTERTAINMENT_COMPLEX" YieldType="YIELD_GOLD" YieldChangeAsOrigin="8" YieldChangeAsDomesticDestination="8" YieldChangeAsInternationalDestination="3"/>
+		<Row DistrictType="DISTRICT_MJENTERTAINMENT_COMPLEX" YieldType="YIELD_FOOD" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="0"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldType="YIELD_FOOD" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="0"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldType="YIELD_FAITH" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="1"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldType="YIELD_FOOD" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="0"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldType="YIELD_SCIENCE" YieldChangeAsOrigin="4" YieldChangeAsDomesticDestination="4" YieldChangeAsInternationalDestination="1"/>
+	</District_TradeRouteYields>
+	
+	<!--邻接加成 -->
+	<District_Adjacencies>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldChangeId="MJCampus_Science"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldChangeId="MJtheater_Science"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldChangeId="MJHoly_Site_Science"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldChangeId="MJEntertainment_Complex_Science"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldChangeId="MJTheater_Culture"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldChangeId="MJCampus_Culture"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldChangeId="MJHoly_Site_Culture"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldChangeId="MJEntertainment_Complex_Culture"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldChangeId="MJHoly_Site_Faith"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldChangeId="MJCampus_Faith"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldChangeId="MJtheater_Faith"/>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldChangeId="MJEntertainment_Complex_Faith"/>
+	</District_Adjacencies>
+	
+	<!--邻接加成类型-->
+	<Adjacency_YieldChanges>
+		<!--DISTRICT_MJCAMPUS-->
+		<Row ID="MJCampus_Science" Description="LOC_DISTRICT_MJCampus_SCIENCE" YieldType="YIELD_SCIENCE" YieldChange="4" TilesRequired="1" AdjacentDistrict="DISTRICT_MJCAMPUS"/>
+		<Row ID="MJCampus_Culture" Description="LOC_DISTRICT_MJCampus_CULTURE" YieldType="YIELD_CULTURE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJCAMPUS"/>
+		<Row ID="MJCampus_Faith" Description="LOC_DISTRICT_MJCampus_FAITH" YieldType="YIELD_FAITH" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJCAMPUS"/>
+		<!--DISTRICT_MJTHEATER-->
+		<Row ID="MJTheater_Culture" Description="LOC_DISTRICT_MJTheater_CULTURE" YieldType="YIELD_CULTURE" YieldChange="4" TilesRequired="1" AdjacentDistrict="DISTRICT_MJTHEATER"/>
+		<Row ID="MJtheater_Science" Description="LOC_DISTRICT_MJTheater_SCIENCE" YieldType="YIELD_SCIENCE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJTHEATER"/>
+		<Row ID="MJtheater_Faith" Description="LOC_DISTRICT_MJTheater_FAITH" YieldType="YIELD_FAITH" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJTHEATER"/>
+		<!--DISTRICT_MJHOLY_SITE-->
+		<Row ID="MJHoly_Site_Faith" Description="LOC_DISTRICT_MJHoly_Site_FAITH" YieldType="YIELD_FAITH" YieldChange="4" TilesRequired="1" AdjacentDistrict="DISTRICT_MJHOLY_SITE"/>
+		<Row ID="MJHoly_Site_Culture" Description="LOC_DISTRICT_MJHoly_Site_CULTURE" YieldType="YIELD_CULTURE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJHOLY_SITE"/>
+		<Row ID="MJHoly_Site_Science" Description="LOC_DISTRICT_MJHoly_Site_SCIENCE" YieldType="YIELD_SCIENCE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJHOLY_SITE"/>
+		<!--DISTRICT_MJENTERTAINMENT_COMPLEX-->
+		<Row ID="MJEntertainment_Complex_Faith" Description="LOC_DISTRICT_MJEntertainment_Complex_FAITH" YieldType="YIELD_FAITH" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJENTERTAINMENT_COMPLEX"/>
+		<Row ID="MJEntertainment_Complex_Culture" Description="LOC_DISTRICT_MJEntertainment_Complex_CULTURE" YieldType="YIELD_CULTURE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJENTERTAINMENT_COMPLEX"/>
+		<Row ID="MJEntertainment_Complex_Science" Description="LOC_DISTRICT_MJEntertainment_Complex_SCIENCE" YieldType="YIELD_SCIENCE" YieldChange="2" TilesRequired="1" AdjacentDistrict="DISTRICT_MJENTERTAINMENT_COMPLEX"/>
+	</Adjacency_YieldChanges>
+
+	<District_GreatPersonPoints>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" GreatPersonClassType="GREAT_PERSON_CLASS_PROPHET" PointsPerTurn="1"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" GreatPersonClassType="GREAT_PERSON_CLASS_SCIENTIST" PointsPerTurn="1"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" GreatPersonClassType="GREAT_PERSON_CLASS_WRITER" PointsPerTurn="1"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" GreatPersonClassType="GREAT_PERSON_CLASS_ARTIST" PointsPerTurn="1"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" GreatPersonClassType="GREAT_PERSON_CLASS_MUSICIAN" PointsPerTurn="1"/>
+	</District_GreatPersonPoints>
+	
+	<District_CitizenYieldChanges>
+		<Row DistrictType="DISTRICT_MJHOLY_SITE" YieldType="YIELD_FAITH" YieldChange="2"/>
+		<Row DistrictType="DISTRICT_MJCAMPUS" YieldType="YIELD_SCIENCE" YieldChange="2"/>
+		<Row DistrictType="DISTRICT_MJTHEATER" YieldType="YIELD_CULTURE" YieldChange="2"/>
+	</District_CitizenYieldChanges>
+</GameData>
